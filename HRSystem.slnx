@@ -1,0 +1,35 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/HRSystem.Application.Contracts/HRSystem.Application.Contracts.csproj" />
+    <Project Path="src/HRSystem.Application/HRSystem.Application.csproj" />
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <Project Path="src/HRSystem.DbMigrator/HRSystem.DbMigrator.csproj" />
+    <Project Path="src/HRSystem.Domain.Shared/HRSystem.Domain.Shared.csproj" />
+    <Project Path="src/HRSystem.Domain/HRSystem.Domain.csproj" />
+    <Project Path="src/HRSystem.EntityFrameworkCore/HRSystem.EntityFrameworkCore.csproj" />
+    <Project Path="src/HRSystem.HttpApi.Client/HRSystem.HttpApi.Client.csproj" />
+    
+    <Project Path="src/HRSystem.HttpApi.Host/HRSystem.HttpApi.Host.csproj" />
+    <Project Path="src/HRSystem.HttpApi/HRSystem.HttpApi.csproj" />
+    
+    
+    
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/HRSystem.Application.Tests/HRSystem.Application.Tests.csproj" />
+    <Project Path="test/HRSystem.Domain.Tests/HRSystem.Domain.Tests.csproj" />
+    <Project Path="test/HRSystem.EntityFrameworkCore.Tests/HRSystem.EntityFrameworkCore.Tests.csproj" />
+    <Project Path="test/HRSystem.HttpApi.Client.ConsoleTestApp/HRSystem.HttpApi.Client.ConsoleTestApp.csproj" />
+    
+    <Project Path="test/HRSystem.TestBase/HRSystem.TestBase.csproj" />
+    
+  </Folder>
+</Solution>

@@ -1,0 +1,14 @@
+{
+  "id": "47fc9397-ad66-4dbc-8558-97a0672bb5e8",
+  "template": "empty",
+  "modules": {
+    "HRSystem": {
+      "path": "HRSystem.abpmdl"
+    }
+  },
+  "runProfiles": {
+    "Default": {
+      "path": "etc/abp-studio/run-profiles/Default.abprun.json"
+    }
+  }
+}

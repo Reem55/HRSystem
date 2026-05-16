@@ -1,0 +1,46 @@
+{
+  "packages": {
+    "HRSystem.Application.Contracts": {
+      "path": "src/HRSystem.Application.Contracts/HRSystem.Application.Contracts.abppkg"
+    },
+    "HRSystem.Application": {
+      "path": "src/HRSystem.Application/HRSystem.Application.abppkg"
+    },
+    "HRSystem.DbMigrator": {
+      "path": "src/HRSystem.DbMigrator/HRSystem.DbMigrator.abppkg"
+    },
+    "HRSystem.Domain.Shared": {
+      "path": "src/HRSystem.Domain.Shared/HRSystem.Domain.Shared.abppkg"
+    },
+    "HRSystem.Domain": {
+      "path": "src/HRSystem.Domain/HRSystem.Domain.abppkg"
+    },
+    "HRSystem.EntityFrameworkCore": {
+      "path": "src/HRSystem.EntityFrameworkCore/HRSystem.EntityFrameworkCore.abppkg"
+    },
+    "HRSystem.HttpApi.Client": {
+      "path": "src/HRSystem.HttpApi.Client/HRSystem.HttpApi.Client.abppkg"
+    },
+    "HRSystem.HttpApi.Host": {
+      "path": "src/HRSystem.HttpApi.Host/HRSystem.HttpApi.Host.abppkg"
+    },
+    "HRSystem.HttpApi": {
+      "path": "src/HRSystem.HttpApi/HRSystem.HttpApi.abppkg"
+    },
+    "HRSystem.Application.Tests": {
+      "path": "test/HRSystem.Application.Tests/HRSystem.Application.Tests.abppkg"
+    },
+    "HRSystem.Domain.Tests": {
+      "path": "test/HRSystem.Domain.Tests/HRSystem.Domain.Tests.abppkg"
+    },
+    "HRSystem.EntityFrameworkCore.Tests": {
+      "path": "test/HRSystem.EntityFrameworkCore.Tests/HRSystem.EntityFrameworkCore.Tests.abppkg"
+    },
+    "HRSystem.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/HRSystem.HttpApi.Client.ConsoleTestApp/HRSystem.HttpApi.Client.ConsoleTestApp.abppkg"
+    },
+    "HRSystem.TestBase": {
+      "path": "test/HRSystem.TestBase/HRSystem.TestBase.abppkg"
+    }
+  }
+}

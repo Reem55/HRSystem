@@ -1,0 +1,16 @@
+{
+  "folders": {
+    "items": {
+      "HRSystem": {}
+    }
+  },
+  "applications": {
+    "HRSystem.HttpApi.Host": {
+      "type": "dotnet-project",
+      "path": "../../../src/HRSystem.HttpApi.Host/HRSystem.HttpApi.Host.csproj",
+      "launchUrl": "https://localhost:44370",
+      "folder": "HRSystem",
+      "runnable": true
+    }
+  }
+}
